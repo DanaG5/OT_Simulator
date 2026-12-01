@@ -1,0 +1,239 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #4a403a;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  user-select: none;
+}
+
+/* Cabecera y Botones tipo bevel retro */
+.header-container {
+  margin-bottom: 20px;
+}
+
+.title-btn, .subtitle-btn {
+  background-color: #2b2b2b;
+  color: #ff9900;
+  border: 1px solid #ffffff;
+  padding: 3px 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 6px;
+  box-shadow: 1px 1px 0px #000;
+}
+
+/* Layout de 3 columnas usando CSS Grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px 15px;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* Bloque individual de cada Distrito */
+.district-block h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tributes-pair {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Tarjeta de cada Tributo */
+.tribute-card {
+  width: 105px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tribute-card img {
+  width: 100px;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid #000000;
+  background-color: #2b2b2b;
+}
+
+.tribute-name {
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 4px;
+  line-height: 1.2;
+}
+
+.status-alive {
+  color: #33ff33;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.status-dead {
+  color: #ff3333;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* Footer / Enlaces inferiores */
+.controls {
+  margin-top: 25px;
+}
+
+.controls a {
+  color: #33ffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.controls a:hover {
+  text-decoration: underline;
+}
+
+.separator {
+  color: #ffffff;
+  margin: 0 5px;
+}
+
+.proceed-wrapper {
+  margin-top: 12px;
+}
+
+.proceed-wrapper a {
+  font-size: 17px;
+}
+
+.slot-card {
+    width: 105px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.slot-card img {
+    width: 100px;
+    height: 110px;
+    object-fit: cover;
+    border: 1px solid #000000;
+    background-color: #2b2b2b;
+}
+
+.slot-name {
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 4px;
+    line-height: 1.2;
+}
+
+.slot-status-alive {
+  color: #33ff33;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.slot-status-dead {
+  color: #ff3333;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* Sección del Jurado en la pantalla principal */
+.jury-preview-section {
+  margin-top: 30px;
+  border-top: 1px solid #666;
+  padding-top: 15px;
+}
+
+.jury-title {
+  color: #ff9900;
+  margin: 0 0 15px 0;
+  font-size: 16px;
+}
+
+.jury-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Utilidades de vista */
+.hidden {
+  display: none !important;
+}
+
+/* Contenedor central de la simulación */
+.sim-content-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  min-height: 400px;
+}
+
+/* Evento individual (fotos + descripción) */
+.sim-event-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 15px 25px;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.sim-event-photos {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.sim-photo-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sim-photo-item img {
+  width: 90px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #000;
+}
+
+.sim-photo-item span {
+  font-size: 11px;
+  font-weight: bold;
+  margin-top: 3px;
+}
+
+.sim-event-text {
+  font-size: 15px;
+  color: #ffffff;
+  margin: 5px 0 0 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.sim-event-text strong {
+  color: #ff9900;
+}

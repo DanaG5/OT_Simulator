@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OT Simulator</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- Cabecera de la app -->
+  <header class="header-container">
+    <button class="title-btn" id="header-title">Operación Triunfo</button>
+    <br>
+    <button class="subtitle-btn" id="header-subtitle">Casting Gala 1</button>
+  </header>
+
+  <div id="setup-view">
+  <!-- Cuadrícula donde se renderizarán los 12 distritos -->
+  <main id="districts-grid" class="grid-container">
+    <!-- Los distritos se insertarán desde JavaScript -->
+  </main>
+
+  <section class="jury-preview-section">
+    <h3 class="jury-title">Jury</h3>
+    <div id="jury-grid" class="jury-container">
+      <!-- El jurado se insertará dinámicamente -->
+    </div>
+  </section>
+
+  <!-- Controles inferiores -->
+  <footer class="controls">
+    <div class="options-links">
+      <a href="#" id="btn-edit">Edit Cast</a>
+    </div>
+    <div class="proceed-wrapper">
+      <a href="#" id="btn-proceed">Proceed.</a>
+    </div>
+  </footer>
+  </div>
+
+  <!-- PANTALLA 2: Simulación de Galas -->
+  <div id="simulation-view" class="hidden">
+    <main id="simulation-content" class="sim-content-container"></main>
+
+    <footer class="controls">
+      <div class="proceed-wrapper">
+        <a href="#" id="btn-sim-next">Proceed.</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/renderer.js"></script>
+</body>
+</html>
